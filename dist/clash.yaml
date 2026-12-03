@@ -130,54 +130,6 @@ proxies:
     alterId: 0
     network: "ws"
 
-  - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-    type: "ss"
-    server: "202.50.253.45"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "美国 纽约州伊利县威廉斯维尔村ColoCrossing有限公司"
-    type: "vmess"
-    server: "172.245.106.236"
-    port: 23567
-    cipher: "auto"
-    uuid: "94b804fa-f7f0-4105-9544-ec667c876bee"
-    alterId: 0
-    network: "tcp"
-
-  - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-    type: "ss"
-    server: "202.50.253.36"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM"
-    type: "vless"
-    server: "196.196.148.85"
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    network: "tcp"
-    sni: "5d0319t.nl7.h1clayd.click"
-    udp: true
-
-  - name: "%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM"
-    type: "vless"
-    server: "196.196.148.90"
-    port: 443
-    uuid: "4201786b-d99b-4147-a5f0-20d47acddb81"
-    network: "tcp"
-    sni: "7aa271t.es9.h1clayd.click"
-    udp: true
-
-  - name: "%E5%BE%B7%E5%9B%BD+%E9%98%BF%E9%87%8C%E4%BA%91"
-    type: "ss"
-    server: "47.254.171.1"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-
   - name: "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
     type: "vless"
     server: "217.60.57.76"
@@ -187,31 +139,48 @@ proxies:
     sni: "glyphs.larchstatic.com"
     udp: true
 
-  - name: "美国 爱荷华州得梅因Microsoft数据中心"
-    type: "vmess"
-    server: "23.94.83.37"
-    port: 52080
-    cipher: "auto"
-    uuid: "355c1760-9bde-4b77-916b-5191e7f704a3"
-    alterId: 0
-    network: "tcp"
+  - name: "%E5%BE%B7%E5%9B%BD+%E9%98%BF%E9%87%8C%E4%BA%91"
+    type: "ss"
+    server: "47.254.171.1"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
 
-  - name: "%E5%A1%9E%E8%88%8C%E5%B0%94+V2CROSS.COM"
-    type: "vless"
-    server: "nl.alpheratzz.org"
-    port: 8443
-    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
-    network: "tcp"
-    sni: "api-v1-6b09ce88.vmagnum.win"
-    udp: true
+  - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+    type: "ss"
+    server: "202.50.253.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
+  - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+    type: "ss"
+    server: "202.50.253.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+    type: "ss"
+    server: "202.50.253.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+    type: "ss"
+    server: "202.50.253.90"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%E8%A5%BF%E7%8F%AD%E7%89%99+V2CROSS.COM"
     type: "vless"
-    server: "31.58.212.76"
-    port: 8443
-    uuid: "d6f86ea2-e932-4ee8-aa54-e5203d42c173"
-    network: "raw"
-    sni: "frames.larchstatic.com"
+    server: "196.196.149.18"
+    port: 443
+    uuid: "4201786b-d99b-4147-a5f0-20d47acddb81"
+    network: "tcp"
+    sni: "4935e4t.de25.h1clayd.click"
     udp: true
 
   - name: "%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0113"
@@ -1093,6 +1062,27 @@ proxies:
     cipher: "aes-256-cfb"
     password: "VcFuyXvND2yQWSFY"
 
+  - name: "%F0%9F%87%BA%F0%9F%87%B8US-156.146.38.170-0155"
+    type: "ss"
+    server: "156.146.38.170"
+    port: 443
+    cipher: "aes-128-gcm"
+    password: "shadowsocks"
+
+  - name: "%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-0242"
+    type: "ss"
+    server: "5.188.181.201"
+    port: 9001
+    cipher: "aes-256-cfb"
+    password: "UkXRsXvR6buDMG2Y"
+
+  - name: "%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-0248"
+    type: "ss"
+    server: "5.188.181.201"
+    port: 9027
+    cipher: "aes-256-cfb"
+    password: "EXN3S3eQpjE7EJu8"
+
 proxy-groups:
   - name: Proxy
     type: select
@@ -1113,21 +1103,21 @@ proxy-groups:
       - "github.com/freefq%20-%20%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%B1%9F%E9%97%A8%E5%B8%82%E7%A7%BB%E5%8A%A8%2012"
       - "github.com/freefq - 美国Fastly全球Anycast节点 13"
       - "github.com/freefq - 美国CloudFlare节点 14"
-      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-      - "美国 纽约州伊利县威廉斯维尔村ColoCrossing有限公司"
-      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-      - "%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM"
-      - "%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM"
+      - "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
       - "%E5%BE%B7%E5%9B%BD+%E9%98%BF%E9%87%8C%E4%BA%91"
-      - "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
-      - "美国 爱荷华州得梅因Microsoft数据中心"
-      - "%E5%A1%9E%E8%88%8C%E5%B0%94+V2CROSS.COM"
-      - "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
+      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+      - "%E8%A5%BF%E7%8F%AD%E7%89%99+V2CROSS.COM"
       - "%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0113"
       - "%F0%9F%87%BA%F0%9F%87%B8US-84.20.27.183-0157"
       - "%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0108"
       - "%F0%9F%87%BA%F0%9F%87%B8US-37.19.198.160-0115"
       - "%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.18-0112"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-37.19.198.243-0121"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.9-0110"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0109"
   - name: Auto
     type: url-test
     proxies:
@@ -1146,21 +1136,21 @@ proxy-groups:
       - "github.com/freefq%20-%20%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%B1%9F%E9%97%A8%E5%B8%82%E7%A7%BB%E5%8A%A8%2012"
       - "github.com/freefq - 美国Fastly全球Anycast节点 13"
       - "github.com/freefq - 美国CloudFlare节点 14"
-      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-      - "美国 纽约州伊利县威廉斯维尔村ColoCrossing有限公司"
-      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-      - "%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM"
-      - "%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM"
+      - "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
       - "%E5%BE%B7%E5%9B%BD+%E9%98%BF%E9%87%8C%E4%BA%91"
-      - "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
-      - "美国 爱荷华州得梅因Microsoft数据中心"
-      - "%E5%A1%9E%E8%88%8C%E5%B0%94+V2CROSS.COM"
-      - "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
+      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+      - "%E8%A5%BF%E7%8F%AD%E7%89%99+V2CROSS.COM"
       - "%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0113"
       - "%F0%9F%87%BA%F0%9F%87%B8US-84.20.27.183-0157"
       - "%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0108"
       - "%F0%9F%87%BA%F0%9F%87%B8US-37.19.198.160-0115"
       - "%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.18-0112"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-37.19.198.243-0121"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.9-0110"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0109"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
