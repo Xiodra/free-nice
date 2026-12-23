@@ -130,15 +130,6 @@ proxies:
     alterId: 0
     network: "ws"
 
-  - name: "%E8%8B%B1%E5%9B%BD+%E6%A1%91%E5%BE%B7%E5%85%B0%E5%A4%A7%E5%AD%A6"
-    type: "vless"
-    server: "es1.efv.me"
-    port: 443
-    uuid: "a44e64bc-72fb-41e6-97ac-54ab1b97d7b9"
-    network: "xhttp"
-    sni: "es1.efv.me"
-    udp: true
-
   - name: "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
     type: "vless"
     server: "170.62.194.101"
@@ -146,6 +137,67 @@ proxies:
     uuid: "e9a26cdb-9557-4575-971b-49ce16f905ac"
     network: "tcp"
     sni: "anytype.io"
+    udp: true
+
+  - name: "%E4%B8%B9%E9%BA%A6+V2CROSS.COM"
+    type: "vless"
+    server: "159.195.248.130"
+    port: 443
+    uuid: "13a35482-25e7-4939-831f-4fb3b70c493a"
+    network: "ws"
+    sni: "tvvtvtv.pages.dev"
+    udp: true
+
+  - name: "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
+    type: "vless"
+    server: "147.90.14.132"
+    port: 443
+    uuid: "92e8d9dc-8e3b-4f81-a278-d18c6bf1b962"
+    network: "ws"
+    sni: "app-base-njw3ky.pages.dev"
+    udp: true
+
+  - name: "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+    type: "trojan"
+    server: "104.19.9.47"
+    port: 2096
+    password: "vP%21XvZBNdw.e%2AddSgmH%21"
+    sni: "N0Q4xprJ2d4X4pRCQ29l8JkcZd0.paGES.DeV"
+    udp: true
+
+  - name: "%E5%B7%B4%E8%A5%BF%E5%9C%A3%E4%BF%9D%E7%BD%97+CloudFlare%E8%8A%82%E7%82%B9"
+    type: "vless"
+    server: "188.114.98.112"
+    port: 80
+    uuid: "0991a0c4-0ee5-4213-af89-7ad589f853f3"
+    network: "ws"
+    sni: "188.114.98.112"
+    udp: true
+
+  - name: "%E7%BE%8E%E5%9B%BD+%E5%8D%8E%E7%9B%9B%E9%A1%BF%E5%B7%9E%E8%A5%BF%E9%9B%85%E5%9B%BEHostwinds%E5%85%AC%E5%8F%B8"
+    type: "vless"
+    server: "104.168.152.26"
+    port: 443
+    uuid: "5e610f80-fc6a-479d-8621-b672355b96a1"
+    network: "ws"
+    sni: "cf-1rm.pages.dev"
+    udp: true
+
+  - name: "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+    type: "vless"
+    server: "cf.3666888.xyz"
+    port: 443
+    uuid: "5e610f80-fc6a-479d-8621-b672355b96a1"
+    network: "ws"
+    sni: "cf-1rm.pages.dev"
+    udp: true
+
+  - name: "%E7%BE%8E%E5%9B%BD+%E5%8D%8E%E7%9B%9B%E9%A1%BF%E5%B7%9E%E8%A5%BF%E9%9B%85%E5%9B%BE%E5%B8%82%E4%BA%9A%E9%A9%AC%E9%80%8A%28Amazon%29%E5%85%AC%E5%8F%B8%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83"
+    type: "trojan"
+    server: "sclass-c2.catcat321.com"
+    port: 20003
+    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
+    sni: "hk.catxstar.com"
     udp: true
 
   - name: "%F0%9F%87%BA%F0%9F%87%B8US-176.126.194.45-0144"
@@ -1038,48 +1090,6 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.184-0286"
-    type: "ss"
-    server: "82.38.31.184"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-
-  - name: "%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.81-0292"
-    type: "ss"
-    server: "202.50.253.81"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%A8%F0%9F%87%BFCZ-152.233.16.130-0231"
-    type: "ss"
-    server: "152.233.16.130"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.108-0318"
-    type: "ss"
-    server: "202.50.253.108"
-    port: 2999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.27-5462"
-    type: "ss"
-    server: "202.50.253.27"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.210-0274"
-    type: "ss"
-    server: "82.38.31.210"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-
 proxy-groups:
   - name: Proxy
     type: select
@@ -1100,8 +1110,14 @@ proxy-groups:
       - "github.com/freefq%20-%20%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%B1%9F%E9%97%A8%E5%B8%82%E7%A7%BB%E5%8A%A8%2012"
       - "github.com/freefq - 美国Fastly全球Anycast节点 13"
       - "github.com/freefq - 美国CloudFlare节点 14"
-      - "%E8%8B%B1%E5%9B%BD+%E6%A1%91%E5%BE%B7%E5%85%B0%E5%A4%A7%E5%AD%A6"
       - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
+      - "%E4%B8%B9%E9%BA%A6+V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+      - "%E5%B7%B4%E8%A5%BF%E5%9C%A3%E4%BF%9D%E7%BD%97+CloudFlare%E8%8A%82%E7%82%B9"
+      - "%E7%BE%8E%E5%9B%BD+%E5%8D%8E%E7%9B%9B%E9%A1%BF%E5%B7%9E%E8%A5%BF%E9%9B%85%E5%9B%BEHostwinds%E5%85%AC%E5%8F%B8"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+      - "%E7%BE%8E%E5%9B%BD+%E5%8D%8E%E7%9B%9B%E9%A1%BF%E5%B7%9E%E8%A5%BF%E9%9B%85%E5%9B%BE%E5%B8%82%E4%BA%9A%E9%A9%AC%E9%80%8A%28Amazon%29%E5%85%AC%E5%8F%B8%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83"
       - "%F0%9F%87%BA%F0%9F%87%B8US-176.126.194.45-0144"
       - "%F0%9F%87%BA%F0%9F%87%B8US-84.20.18.99-0140"
       - "%F0%9F%87%BA%F0%9F%87%B8US-95.215.201.18-0325"
@@ -1109,12 +1125,6 @@ proxy-groups:
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.81-0149"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.18-5536"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.72-0225"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.54-0296"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.36-0664"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-158.173.4.209-0142"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.45-0202"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.27-0200"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-158.173.6.209-0179"
   - name: Auto
     type: url-test
     proxies:
@@ -1133,8 +1143,14 @@ proxy-groups:
       - "github.com/freefq%20-%20%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%B1%9F%E9%97%A8%E5%B8%82%E7%A7%BB%E5%8A%A8%2012"
       - "github.com/freefq - 美国Fastly全球Anycast节点 13"
       - "github.com/freefq - 美国CloudFlare节点 14"
-      - "%E8%8B%B1%E5%9B%BD+%E6%A1%91%E5%BE%B7%E5%85%B0%E5%A4%A7%E5%AD%A6"
       - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
+      - "%E4%B8%B9%E9%BA%A6+V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+      - "%E5%B7%B4%E8%A5%BF%E5%9C%A3%E4%BF%9D%E7%BD%97+CloudFlare%E8%8A%82%E7%82%B9"
+      - "%E7%BE%8E%E5%9B%BD+%E5%8D%8E%E7%9B%9B%E9%A1%BF%E5%B7%9E%E8%A5%BF%E9%9B%85%E5%9B%BEHostwinds%E5%85%AC%E5%8F%B8"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+      - "%E7%BE%8E%E5%9B%BD+%E5%8D%8E%E7%9B%9B%E9%A1%BF%E5%B7%9E%E8%A5%BF%E9%9B%85%E5%9B%BE%E5%B8%82%E4%BA%9A%E9%A9%AC%E9%80%8A%28Amazon%29%E5%85%AC%E5%8F%B8%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83"
       - "%F0%9F%87%BA%F0%9F%87%B8US-176.126.194.45-0144"
       - "%F0%9F%87%BA%F0%9F%87%B8US-84.20.18.99-0140"
       - "%F0%9F%87%BA%F0%9F%87%B8US-95.215.201.18-0325"
@@ -1142,12 +1158,6 @@ proxy-groups:
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.81-0149"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.18-5536"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.72-0225"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.54-0296"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.36-0664"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-158.173.4.209-0142"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.45-0202"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.27-0200"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-158.173.6.209-0179"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
