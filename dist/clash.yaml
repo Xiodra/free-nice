@@ -130,47 +130,22 @@ proxies:
     alterId: 0
     network: "ws"
 
-  - name: "%E7%BE%8E%E5%9B%BD+%E5%8A%A0%E5%88%A9%E7%A6%8F%E5%B0%BC%E4%BA%9A"
+  - name: "%E7%BE%8E%E5%9B%BD+Xerox"
     type: "vless"
-    server: "64.188.91.137"
-    port: 36443
-    uuid: "f9f26b6f-f237-46f6-9eab-fc348c913f4f"
-    network: "grpc"
-    sni: "plpl4354.skiki.pro"
-    udp: true
-
-  - name: "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
-    type: "vless"
-    server: "132.243.65.220"
-    port: 8443
-    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
-    network: "xhttp"
-    sni: "ee3.relayhub.icu"
-    udp: true
-
-  - name: "%E7%BE%8E%E5%9B%BD+%E5%8D%8E%E7%9B%9B%E9%A1%BFCogent%E9%80%9A%E4%BF%A1%E5%85%AC%E5%8F%B8"
-    type: "ss"
-    server: "38.109.228.149"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
-    type: "vless"
-    server: "45.43.206.43"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    sni: "cloudflare.com"
-    udp: true
-
-  - name: "%E4%B9%8C%E5%85%8B%E5%85%B0+V2CROSS.COM"
-    type: "vless"
-    server: "46.28.70.173"
+    server: "13.141.36.33"
     port: 443
-    uuid: "2a32bb23-ba3c-4c61-a6ae-0a13bea2e347"
-    network: "tcp"
-    sni: "www.ubuntu.com"
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    network: "xhttp"
+    sni: "80cb66x.nl13.h1clayd.click"
+    udp: true
+
+  - name: "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+    type: "vless"
+    server: "tool.toolfable.com"
+    port: 443
+    uuid: "9015df98-bede-40a9-a3ea-bd7b9973b48d"
+    network: "ws"
+    sni: "tool.toolfable.com"
     udp: true
 
   - name: "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
@@ -1085,6 +1060,27 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
+  - name: "%F0%9F%87%B3%F0%9F%87%B1NL-109.201.152.181-8331"
+    type: "ss"
+    server: "109.201.152.181"
+    port: 443
+    cipher: "aes-128-cfb"
+    password: "shadowsocks"
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.90-0216"
+    type: "ss"
+    server: "82.153.62.90"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A9%F0%9F%87%AADE-151.242.31.81-0247"
+    type: "ss"
+    server: "151.242.31.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
 proxy-groups:
   - name: Proxy
     type: select
@@ -1105,11 +1101,8 @@ proxy-groups:
       - "github.com/freefq%20-%20%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%B1%9F%E9%97%A8%E5%B8%82%E7%A7%BB%E5%8A%A8%2012"
       - "github.com/freefq - 美国Fastly全球Anycast节点 13"
       - "github.com/freefq - 美国CloudFlare节点 14"
-      - "%E7%BE%8E%E5%9B%BD+%E5%8A%A0%E5%88%A9%E7%A6%8F%E5%B0%BC%E4%BA%9A"
-      - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
-      - "%E7%BE%8E%E5%9B%BD+%E5%8D%8E%E7%9B%9B%E9%A1%BFCogent%E9%80%9A%E4%BF%A1%E5%85%AC%E5%8F%B8"
-      - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
-      - "%E4%B9%8C%E5%85%8B%E5%85%B0+V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+Xerox"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
       - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.54-0178"
       - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.180-0240"
@@ -1120,6 +1113,9 @@ proxy-groups:
       - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.171-0333"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.72-5483"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.45-0188"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-158.173.4.209-0352"
+      - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.216-0177"
+      - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.117-0162"
   - name: Auto
     type: url-test
     proxies:
@@ -1138,11 +1134,8 @@ proxy-groups:
       - "github.com/freefq%20-%20%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%B1%9F%E9%97%A8%E5%B8%82%E7%A7%BB%E5%8A%A8%2012"
       - "github.com/freefq - 美国Fastly全球Anycast节点 13"
       - "github.com/freefq - 美国CloudFlare节点 14"
-      - "%E7%BE%8E%E5%9B%BD+%E5%8A%A0%E5%88%A9%E7%A6%8F%E5%B0%BC%E4%BA%9A"
-      - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
-      - "%E7%BE%8E%E5%9B%BD+%E5%8D%8E%E7%9B%9B%E9%A1%BFCogent%E9%80%9A%E4%BF%A1%E5%85%AC%E5%8F%B8"
-      - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
-      - "%E4%B9%8C%E5%85%8B%E5%85%B0+V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+Xerox"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
       - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.54-0178"
       - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.180-0240"
@@ -1153,6 +1146,9 @@ proxy-groups:
       - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.171-0333"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.72-5483"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.45-0188"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-158.173.4.209-0352"
+      - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.216-0177"
+      - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.117-0162"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
